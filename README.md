@@ -9,11 +9,11 @@ I'm interested in **AI engineering, forward deployed and GTM engineering interns
 | Project | What it is | Built with |
 |---|---|---|
 | **[VolCast](https://github.com/Anasshm1/VolCast)** | Can a neural network beat a classic model at forecasting market volatility? No, and I explain two mistakes I had to fix to be sure | Python, PyTorch |
-| **SolarPilot** | CRM for solar installers. AI reads the electricity bill, plain code calculates the quote and scores the lead | React, FastAPI, SQLite |
+| **[SolarPilot](https://github.com/Anasshm1/SolarPilot)** | CRM for solar installers. AI reads the electricity bill, plain code calculates the quote and scores the lead | React, FastAPI, SQLite |
 | **Dealership CRM** | Client project: customer follow-up and official PDF quotes in French and Arabic | React, Node.js, PostgreSQL |
 | **Bug tracker** | Internship project: finds duplicate tickets while you type and sends an alert when a ticket is stuck | Spring Boot, React, PostgreSQL |
 
-The last three are private. I'm happy to show them on a call.
+The last two are private. I'm happy to show them on a call.
 
 ![SolarPilot: the installer's tasks of the day, with fictional data](solarpilot.png)
 
